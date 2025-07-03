@@ -1,4 +1,4 @@
-## HOW TO SET UP SERVER ON YOUR LOCAL MACHINE
+## HOW TO SET UP SERVER ON YOUR DEVICE
 + Set up your SQL databases in WAMPSERVER
   + CRITICAL NOTE: You have to set this up first before you can proceed with the later instructions!
   + Before downloading WAMPSERVER, download the C++ distributables first. 
