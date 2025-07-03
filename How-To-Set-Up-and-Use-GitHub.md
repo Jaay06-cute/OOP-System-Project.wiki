@@ -1,4 +1,6 @@
 ## GENERAL GITHUB NOTES
+This guide assumes that you have (1) already have downloaded NETBEANS, (2) already have downloaded GIT, (3) already have downloaded GITHUB and (4) have already set this up to operational level. 
+
 + To CLONE a Repository
   + Team > Git > Clone > Copy & Paste the Repository's Path/URL > Set the necesarry details: username, password
   + ![image](https://github.com/user-attachments/assets/74b15244-da19-421e-a0a6-7da44f2b0a21)
