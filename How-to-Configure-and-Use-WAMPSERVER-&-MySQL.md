@@ -31,6 +31,8 @@
   + ![image](https://github.com/user-attachments/assets/c45ce2ff-11a3-45e0-bd1c-d3e249042ed2)
 
 ## Bind your WAMPSERVER with NETBEANS (IDE and Code)
+  + Before you can use this, you need to have your MySQL configured. Use this YouTube link to learn more about localhost PhpMyAdmin [https://www.youtube.com/watch?app=desktop&v=tz5iWA9tbpE]
+  + You can improve .sql files instead given that we have preconfigured files already. [TECHNICAL DEBT: create THIS!!!1]
   + Click [Services] > Databases
     + ![image](https://github.com/user-attachments/assets/009904ea-b0fc-4af7-815a-cfcce61ba618)
   +  Right click the [Databases] and then click [New Connection] to bind your recently downloaded WAMPSERVER into your NETBEANS
