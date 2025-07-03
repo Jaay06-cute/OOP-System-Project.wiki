@@ -2,7 +2,7 @@
 + Set up your SQL databases in WAMPSERVER
   + CRITICAL NOTE: You have to set this up first before you can proceed with the later instructions!
   + Before downloading WAMPSERVER, download the C++ distributables first. 
-     + Download it in this link [https://wampserver.aviatechno.net/]
+     + Download it in this link `https://wampserver.aviatechno.net/`
      + Scroll down the website until you can see this:
      + ![image](https://github.com/user-attachments/assets/d28313df-0630-4d80-b741-905fdac1cac8)
      + ![image](https://github.com/user-attachments/assets/9dec1a3f-8d23-4d12-8158-4479a357670f)
