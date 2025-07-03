@@ -6,6 +6,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas consequat fauc
 
 # UML Diagrams
 ## Class Diagram
+![1](https://github.com/user-attachments/assets/5bbee4c5-3b08-4660-be9d-39be4d22a76f)
 ## Use Case Diagram
 ## Activity Diagram
 
